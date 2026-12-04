@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blush Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        
+<div class="search">
+    <img src="Baggg.jpg.png" class="bag" alt="">
+
+    <input type="search" placeholder=>
+
+    <span class="search-icon">⌕</span>
+</div>
+
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About us</a>
+            <a href="shopping.html">Shopping Page</a>
+            <a href="Contact.html">Contact us</a>
+        </nav>
+
+        <!-- LOGO -->
+
+        <div class="brand">
+
+            <div class="brand-name">
+                BLUSH<br>
+                BEAUTY
+            </div>
+
+            <img src="logo.png" alt="Blush Beauty Logo">
+
+        </div>
+
+    </header>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f5f2;
+    color: #423b3b;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    width: 100%;
+    padding: 4.7vw 3.6vw 0;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 0.98fr 1.38fr;
+    gap: 5.1vw;
+    align-items: center;
+    min-height: 39vw;
+}
+
+.intro {
+    align-self: start;
+    padding-top: 0.4vw;
+}
+
+.eyebrow {
+    font-size: clamp(13px, 1.7vw, 24px);
+    letter-spacing: 0.34em;
+    color: #77706e;
+    margin: 0 0 7px 15px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 3.1vw, 46px);
+    font-weight: normal;
+    margin: 0 0 3px;
+    color: #514747;
+}
+
+.intro-copy {
+    font-size: clamp(14px, 1.62vw, 23px);
+    line-height: 1.32;
+    margin: 0 0 3.1vw 5px;
+    color: #383333;
+}
+
+/* CONTACT INFORMATION */
+
+.details {
+    margin-left: 8px;
+    display: grid;
+    gap: 11px;
+}
+
+.detail {
+    display: grid;
+    grid-template-columns: 43px 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.detail-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    color: #d66d91;
+    background: #f4e5e9;
+    border-radius: 3px;
+}
+
+.detail-icon svg {
+    width: 29px;
+    height: 29px;
+    fill: currentColor;
+}
+
+.detail strong {
+    display: block;
+    font-size: clamp(15px, 1.8vw, 25px);
+    line-height: 1.05;
+    color: #333;
+}
+
+.detail span {
+    display: block;
+    color: #ad7d88;
+    font-size: clamp(12px, 1.45vw, 20px);
+    white-space: nowrap;
+}
+
+/* MAKEUP IMAGE */
+
+.product-photo {
+    width: 100%;
+    display: block;
+    aspect-ratio: 365 / 457;
+    object-fit: cover;
+    border-radius: 15%;
+}
+
+/* CONTACT FORM */
+
+.form-card {
+    background: #fcebed;
+    border-radius: 8%;
+    padding: 1.1vw 2vw 0.6vw;
+}
+
+label {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(15px, 1.6vw, 23px);
+    color: #302a2a;
+    margin: 0 0 5px;
+}
+
+.field {
+    margin-bottom: 1.35vw;
+}
+
+input,
+textarea {
+    width: 100%;
+    border: 1px solid #bba9a9;
+    border-radius: 12px;
+    background: rgba(255,255,255,.12);
+    padding: 9px 12px;
+    font: 16px Arial;
+    color: #393333;
+    outline: none;
+}
+
+input {
+    height: 3vw;
+    min-height: 34px;
+}
+
+textarea {
+    height: 5vw;
+    min-height: 68px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #9d5968;
+}
+
+.send {
+    display: block;
+    width: 56%;
+    margin: 1.1vw auto 0;
+    border: 0;
+    border-radius: 30px;
+    padding: 11px 12px;
+    background: #9d5968;
+    color: #fff5f4;
+    font-family: Georgia, serif;
+    font-size: clamp(16px, 1.7vw, 24px);
+    cursor: pointer;
+}
+
+.send:hover {
+    background: #874957;
+}
+
+/* FOOTER */
+
+.footer {
+    margin: 6.7vw -3.6vw 0;
+    position: relative;
+    width: 100vw;
+    min-height: 150px;
+    padding-bottom: 20px;
+}
+
+/* Makeup tools image – far left.*/
+
+.tools-photo {
+    position: absolute;
+    left: 3.7vw;
+    bottom: 5px;
+
+    width: min(20.2vw, 285px);
+    height: auto;
+
+    display: block;
+}
+
+/* FOLLOW OUR JOURNEY - Exactly in the center of the page.*/
+
+.follow-title {
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 60vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #5a4e4e;
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 43px);
+
+    white-space: nowrap;
+
+    gap: 12px;
+}
+
+.follow-title::before,
+.follow-title::after {
+    content: "";
+    height: 2px;
+    background: #9e9290;
+    flex: 1;
+}
+
+/*Icons – below the title and centered on the page.*/
+
+.social-row {
+    position: absolute;
+
+    top: 60px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 50vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(55px, 8vw, 115px);
+
+    padding: 12px 0 22px;
+}
+
+.social-row a {
+    color: #050505;
+    display: inline-flex;
+}
+
+.social-row svg {
+    width: clamp(30px, 3.4vw, 48px);
+    height: clamp(30px, 3.4vw, 48px);
+}
+
+/* MAKEUP TOOLS IMAGE */
+
+tools-photo {
+
+    position: absolute;
+
+    left: 3.7vw;
+
+    bottom: 5px;
+
+    width: min(20.2vw, 285px);
+
+    height: auto;
+
+    display: block;
+
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 760px) {
+
+    .page {
+        padding: 28px 20px 0;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro {
+        padding-top: 0;
+    }
+
+    .intro-copy {
+        margin-bottom: 25px;
+    }
+
+    .details {
+        margin-bottom: 5px;
+    }
+
+    .product-photo {
+        width: min(100%, 380px);
+        margin: auto;
+        aspect-ratio: 1 / 1.1;
+    }
+
+    .form-card {
+        padding: 20px;
+        border-radius: 28px;
+    }
+
+    .field {
+        margin-bottom: 15px;
+    }
+
+    input {
+        height: 42px;
+    }
+
+    textarea {
+        height: 100px;
+    }
+
+    .send {
+        margin-top: 15px;
+        padding: 12px;
+    }
+
+    .footer {
+        margin: 45px -20px 0;
+    }
+
+    .follow-title {
+        font-size: 23px;
+        gap: 7px;
+    }
+
+    .social-row {
+        gap: 45px;
+        padding: 16px 0 22px;
+    }
+
+    .tools-photo {
+        width: 190px;
+        margin: 0 0 0 20px;
+    }
+
+    .detail span {
+        white-space: normal;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+<section class="contact">
+
+<!-- LEFT SIDE -->
+
+<div class="intro">
+
+<p class="eyebrow">CONTACT US</p>
+
+<h1>GET IN TOUCH</h1>
+
+<p class="intro-copy">
+We’d love to hear from you!<br>
+Whether you have a question,<br>
+feedback, or just want to say hello,<br>
+our team is here for you.
+</p>
+
+<div class="details">
+
+<div class="detail">
+
+<div class="detail-icon">
+<svg viewBox="0 0 24 24">
+<path d="M12 2a8 8 0 0 0-8 8c0 5.5 8 12 8 12s8-6.5 8-12a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+</svg>
+</div>
+
+<div>
+<strong>OUR LOCATION</strong>
+<span>123 Beauty Street, Muscat, Oman</span>
+</div>
+
+</div>
+
+<div class="detail">
+
+<div class="detail-icon">
+<svg viewBox="0 0 24 24">
+<path d="M2 5h20v14H2V5zm10 8L3.5 6.5v11h17v-11L12 13zm0-1.8 8-5.2H4l8 5.2z"/>
+</svg>
+</div>
+
+<div>
+<strong>EMAIL US</strong>
+<span>mailto:hello@blushbeauty.com</span>
+</div>
+
+</div>
+
+<div class="detail">
+
+<div class="detail-icon">
+<svg viewBox="0 0 24 24">
+<path d="M6.6 2.8 10 6.9 8 9.2c1.2 2.4 2.9 4.1 5.3 5.3l2.3-2 4.1 3.4-.8 4c-.2.9-1 1.5-1.9 1.4C8.8 20.2 3.8 15.2 2.7 7c-.1-.9.5-1.7 1.4-1.9l2.5-.3z"/>
+</svg>
+</div>
+
+<div>
+<strong>CALL US</strong>
+<span>+968 9000 0000</span>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<!-- CENTER IMAGE -->
+
+<img
+class="product-photo"
+src="BLLUSH.jpg.png"
+alt="Pink blush makeup"
+>
+
+<!-- RIGHT SIDE FORM -->
+
+<form class="form-card"
+onsubmit="event.preventDefault(); alert('Thank you for contacting Blush Beauty!');">
+
+<div class="field">
+<label for="name">Full Name*</label>
+<input id="name" type="text" required>
+</div>
+
+<div class="field">
+<label for="email">E-mail Address*</label>
+<input id="email" type="email" required>
+</div>
+
+<div class="field">
+<label for="subject">Subject*</label>
+<input id="subject" type="text" required>
+</div>
+
+<div class="field">
+<label for="message">Your message*</label>
+<textarea id="message" required></textarea>
+</div>
+
+<button class="send" type="submit">
+SEND
+</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="follow-title">
+<span>FOLLOW OUR JOURNEY</span>
+</div>
+
+<!-- SOCIAL MEDIA ICONS -->
+
+<nav class="social-row">
+
+<a href="https://www.instagram.com/" target="_blank">
+<svg viewBox="0 0 24 24" fill="none"
+stroke="currentColor" stroke-width="1.8">
+<rect x="3" y="3" width="18" height="18" rx="5"/>
+<circle cx="12" cy="12" r="4"/>
+<circle cx="18" cy="6" r="1"
+fill="currentColor" stroke="none"/>
+</svg>
+</a>
+
+<a href="https://www.facebook.com/" target="_blank">
+<svg viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="11" fill="currentColor"/>
+<path d="M13.6 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.4V13h2.8v8h3.4z"
+fill="#fff"/>
+</svg>
+</a>
+
+<a href="https://x.com/" target="_blank">
+<svg viewBox="0 0 24 24" fill="none"
+stroke="currentColor" stroke-width="1.5">
+<path d="M3 2.5 21 21.5M21 2.5 3 21.5M3 2.5h4.5L21 21.5h-4.5L3 2.5z"/>
+</svg>
+</a>
+
+</nav>
+
+<!-- MAKEUP TOOLS IMAGE -->
+
+<img
+class="tools-photo"
+src="Makeuppp. Brush.jpg.png"
+alt="Makeup brushes and beauty tools"
+>
+
+</footer>
+
+</main>
+
+</body>

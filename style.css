@@ -1,0 +1,933 @@
+/* =========================================
+   GENERAL
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-color:#f8f5f3;
+
+    color: #3f3034;
+}
+
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    width: 100%;
+
+    height: 125px;
+
+    background-color: #a45768;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 45px;
+}
+
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.brand {
+    width: 300px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.brand-name {
+    color: white;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+
+    line-height: 0.9;
+
+    width: 120px;
+}
+
+.brand img {
+    width: 85px;
+
+    height: 85px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.nav {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex: 1;
+}
+
+.nav a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 17px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.search-box {
+    width: 210px;
+
+    height: 45px;
+
+    background-color: white;
+
+    border-radius: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 15px;
+}
+
+.search-box input {
+    width: 160px;
+
+    height: 35px;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+.search-box span {
+    color: #a45768;
+
+    font-size: 28px;
+}
+
+
+
+/* =========================================
+   HOME
+========================================= */
+
+.hero {
+    width: 100%;
+
+    min-height: 543px;
+
+    background-color: #f8f5f3;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 50px 70px;
+}
+
+
+
+/* =========================================
+   HOME TEXT
+========================================= */
+
+.hero-content {
+    width: 58%;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+
+    font-size: 47px;
+
+    font-weight: normal;
+
+    color: #3f3034;
+
+    margin-bottom: 22px;
+}
+
+.hero-content p {
+    width: 570px;
+
+    max-width: 100%;
+
+    font-size: 19px;
+
+    line-height: 1.55;
+
+    color: #44383a;
+
+    margin-bottom: 27px;
+}
+
+
+
+/* =========================================
+   SHOP NOW
+========================================= */
+
+.hero-content button {
+    width: 155px;
+
+    height: 43px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background-color: #a45768;
+
+    color: white;
+
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+.hero-content button:hover {
+    background-color: #873f51;
+}
+
+
+
+/* =========================================
+   HERO IMAGE
+========================================= */
+
+.hero-image {
+    width: 42%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 340px;
+
+    height: 400px;
+
+    object-fit: cover;
+}
+
+
+
+/* =========================================
+   BOTTOM FEATURES
+========================================= */
+
+.features {
+    width: 100%;
+
+    height: 100px;
+
+    background-color: #a45768;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-around;
+
+    padding: 0 30px;
+}
+
+
+
+/* =========================================
+   FEATURE
+========================================= */
+
+.feature {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: white;
+}
+
+.circle {
+    width: 32px;
+
+    height: 32px;
+
+    background-color: #f9e9ed;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #a45768;
+
+    font-size: 22px;
+
+    flex-shrink: 0;
+}
+.circle img {
+    width: 45px;
+    height: 40px;
+    object-fit: contain;
+}
+.feature h3 {
+    font-size: 16px;
+
+    margin-bottom: 3px;
+}
+
+.feature p {
+    font-size: 13px;
+
+    color: #f8eeee;
+}س
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f5f1;
+    color: #554b49;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+
+.header {
+    min-height: 120px;
+    background-color: #a05265;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px 30px;
+    gap: 20px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search input {
+    width: 190px;
+    height: 45px;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    outline: none;
+}
+
+.bag {
+    font-size: 32px;
+    color: white;
+}
+
+.search-icon {
+    font-size: 30px;
+    color: #a05265;
+    margin-left: -60px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f3cbd3;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 0.9;
+}
+
+.logo-circle {
+    width: 100px;
+    height: 100px;
+    background: #f9e3e9;
+    border-radius: 50%;
+    color: #a05265;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-style: italic;
+}
+
+/* Main */
+
+.main-section {
+    min-height: 480px;
+    display: grid;
+    grid-template-columns: 1.3fr 0.65fr 0.9fr;
+    align-items: center;
+    gap: 25px;
+    padding: 55px 30px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 35px;
+}
+
+.left-section p,
+.right-section p {
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.left-section hr {
+    margin: 40px 0 30px;
+    border: none;
+    height: 2px;
+    background: #796c67;
+}
+
+.mission {
+    margin-left: 3px;
+}
+
+.right-section p {
+    margin-bottom: 20px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 325px;
+    object-fit: cover;
+    border-radius: 45px;
+}
+
+/* Footer */
+
+.footer {
+    min-height: 105px;
+    border-top: 2px solid #a69b98;
+    border-bottom: 5px solid #a05265;
+    background: #fffafa;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.heart {
+    font-size: 90px;
+    color: #d88da0;
+}
+
+.footer-text h3 {
+    color: #a05265;
+    font-size: 17px;
+}
+
+.footer-text p {
+    color: #b48d96;
+    margin-top: 5px;
+}
+
+.lipstick {
+    font-size: 30px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .header {
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .main-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .product-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.product-image img {
+    width: 350px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .main-section {
+        display: flex;
+        flex-direction: column;
+        padding: 35px 20px;
+        gap: 30px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .product-image {
+        width: 80%;
+    }
+
+    .product-image img {
+        height: 280px;
+    }
+
+    .footer {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .heart {
+        font-size: 50px;
+    }
+
+    .lipstick {
+        font-size: 20px;
+    }
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f5f2;
+    color: #423b3b;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    width: 100%;
+    padding: 4.7vw 3.6vw 0;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 0.98fr 1.38fr;
+    gap: 5.1vw;
+    align-items: center;
+    min-height: 39vw;
+}
+
+.intro {
+    align-self: start;
+    padding-top: 0.4vw;
+}
+
+.eyebrow {
+    font-size: clamp(13px, 1.7vw, 24px);
+    letter-spacing: 0.34em;
+    color: #77706e;
+    margin: 0 0 7px 15px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 3.1vw, 46px);
+    font-weight: normal;
+    margin: 0 0 3px;
+    color: #514747;
+}
+
+.intro-copy {
+    font-size: clamp(14px, 1.62vw, 23px);
+    line-height: 1.32;
+    margin: 0 0 3.1vw 5px;
+    color: #383333;
+}
+
+/* =========================
+   CONTACT INFORMATION
+========================= */
+
+.details {
+    margin-left: 8px;
+    display: grid;
+    gap: 11px;
+}
+
+.detail {
+    display: grid;
+    grid-template-columns: 43px 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.detail-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    color: #d66d91;
+    background: #f4e5e9;
+    border-radius: 3px;
+}
+
+.detail-icon svg {
+    width: 29px;
+    height: 29px;
+    fill: currentColor;
+}
+
+.detail strong {
+    display: block;
+    font-size: clamp(15px, 1.8vw, 25px);
+    line-height: 1.05;
+    color: #333;
+}
+
+.detail span {
+    display: block;
+    color: #ad7d88;
+    font-size: clamp(12px, 1.45vw, 20px);
+    white-space: nowrap;
+}
+
+/* =========================
+   MAKEUP IMAGE
+========================= */
+
+.product-photo {
+    width: 100%;
+    display: block;
+    aspect-ratio: 365 / 457;
+    object-fit: cover;
+    border-radius: 15%;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.form-card {
+    background: #fcebed;
+    border-radius: 8%;
+    padding: 1.1vw 2vw 0.6vw;
+}
+
+label {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(15px, 1.6vw, 23px);
+    color: #302a2a;
+    margin: 0 0 5px;
+}
+
+.field {
+    margin-bottom: 1.35vw;
+}
+
+input,
+textarea {
+    width: 100%;
+    border: 1px solid #bba9a9;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 9px 12px;
+    font: 16px Arial;
+    color: #393333;
+    outline: none;
+}
+
+input {
+    height: 3vw;
+    min-height: 34px;
+}
+
+textarea {
+    height: 5vw;
+    min-height: 68px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #9d5968;
+}
+
+.send {
+    display: block;
+    width: 56%;
+    margin: 1.1vw auto 0;
+    border: 0;
+    border-radius: 30px;
+    padding: 11px 12px;
+    background: #9d5968;
+    color: #fff5f4;
+    font-family: Georgia, serif;
+    font-size: clamp(16px, 1.7vw, 24px);
+    cursor: pointer;
+}
+
+.send:hover {
+    background: #874957;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    margin: 6.7vw -3.6vw 0;
+    position: relative;
+    width: 100vw;
+    min-height: 170px;
+    padding-bottom: 20px;
+}
+
+/* صورة أدوات المكياج - يسار */
+
+.tools-photo {
+    position: absolute;
+    left: 3.7vw;
+    bottom: 5px;
+
+    width: min(20.2vw, 285px);
+    height: auto;
+
+    display: block;
+}
+
+/* FOLLOW OUR JOURNEY - منتصف الصفحة */
+
+.follow-title {
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 60vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #5a4e4e;
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 43px);
+
+    white-space: nowrap;
+    gap: 12px;
+}
+
+.follow-title::before,
+.follow-title::after {
+    content: "";
+    height: 2px;
+    background: #9e9290;
+    flex: 1;
+}
+
+/* SOCIAL MEDIA - تحت العنوان */
+
+.social-row {
+    position: absolute;
+
+    top: 60px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 50vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(55px, 8vw, 115px);
+
+    padding: 12px 0 22px;
+}
+
+.social-row a {
+    color: #050505;
+    display: inline-flex;
+}
+
+.social-row svg {
+    width: clamp(30px, 3.4vw, 48px);
+    height: clamp(30px, 3.4vw, 48px);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 760px) {
+
+    .page {
+        padding: 28px 20px 0;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro {
+        padding-top: 0;
+    }
+
+    .intro-copy {
+        margin-bottom: 25px;
+    }
+
+    .details {
+        margin-bottom: 5px;
+    }
+
+    .product-photo {
+        width: min(100%, 380px);
+        margin: auto;
+        aspect-ratio: 1 / 1.1;
+    }
+
+    .form-card {
+        padding: 20px;
+        border-radius: 28px;
+    }
+
+    .field {
+        margin-bottom: 15px;
+    }
+
+    input {
+        height: 42px;
+    }
+
+    textarea {
+        height: 100px;
+    }
+
+    .send {
+        margin-top: 15px;
+        padding: 12px;
+    }
+
+    .footer {
+        margin: 45px -20px 0;
+        min-height: 160px;
+    }
+
+    .follow-title {
+        width: 90vw;
+        font-size: 23px;
+        gap: 7px;
+    }
+
+    .social-row {
+        width: 90vw;
+        gap: 45px;
+        padding: 16px 0 22px;
+    }
+
+    .tools-photo {
+        width: 190px;
+        left: 20px;
+        margin: 0;
+    }
+
+    .detail span {
+        white-space: normal;
+    }
+}
+}
