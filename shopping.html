@@ -17,7 +17,7 @@
 <div class="search">
     <img src="Baggg.jpg.png" class="bag" alt="">
 
-    <input type="search" placeholder=>
+    <input type="text" placeholder="Search product...">
 
     <span class="search-icon">⌕</span>
 </div>
@@ -76,7 +76,7 @@
         </div>
 
         <img class="banner"
-        src="Makeup Brush.jpg.png"
+        src="Makeup%20Brush.jpg.png"
         alt="Beauty essentials">
     </div>
 
@@ -85,25 +85,25 @@
     <div class="products" id="products">
 
         <div class="product">
-            <img src="Foundation.jpg.png">
-            <h3>Foundation</h3>
+            <img src="Foundation.jpg.png"alt="Foundation">
+            <h2>Foundation</h2>
             <button onclick="addCart('Foundation')">Add to Cart</button>
         </div>
 
         <div class="product">
-            <img src="Mascara.jpg.png">
+            <img src="Mascara.jpg.png"alt="Mascara">
             <h3>Mascara</h3>
             <button onclick="addCart('Mascara')">Add to Cart</button>
         </div>
 
         <div class="product">
-            <img src="Blush.jpg.png">
+            <img src="Blush.jpg.png"alt="Blush">
             <h3>Blush</h3>
             <button onclick="addCart('Blush')">Add to Cart</button>
         </div>
 
         <div class="product">
-            <img src="Cream blush pallet.png" alt="Cream blush palette">
+            <img src="Cream%20blush%20pallet.png" alt="Cream blush palette">
             <h3>Cream blush palette</h3>
             <button onclick="addCart('Cream blush palette')">Add to Cart</button>
         </div>
@@ -117,160 +117,7 @@
 </section>
 
 
-<style>
 
-/* SHOP SECTION */
-
-.shop-section {
-    background: #f5f3f0;
-    padding: 60px 30px 20px;
-    color: #51434a;
-}
-
-.intro {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-}
-
-.intro h1 {
-    font-family: Georgia, serif;
-    font-size: 34px;
-    margin-bottom: 8px;
-}
-
-.intro p {
-    font-size: 18px;
-}
-
-.banner {
-    width: 45%;
-    height: 190px;
-    object-fit: cover;
-}
-
-.search-box {
-    margin-top: 30px;
-    background: white;
-    border-radius: 30px;
-    width: 380px;
-    max-width: 100%;
-    padding: 12px 20px;
-    box-shadow: 0 5px 12px #ccc;
-    display: flex;
-    justify-content: space-between;
-}
-
-.search-box input {
-    border: none;
-    outline: none;
-    font-size: 18px;
-    width: 90%;
-}
-
-.search-box span {
-    font-size: 28px;
-    color: #a05268;
-}
-
-/* FILTERS */
-
-.filters {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    margin: 35px 10px;
-    font-size: 17px;
-}
-
-/* PRODUCTS */
-
-.products {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 35px;
-}
-
-.product {
-    background: white;
-    text-align: center;
-    padding: 15px;
-    box-shadow: 0 5px 15px #ddd;
-    transition: 0.3s;
-}
-
-.product:hover {
-    transform: translateY(-7px);
-}
-
-.product img {
-    width: 100%;
-    height: 180px;
-    object-fit: contain;
-}
-
-.product h3 {
-    color: #a05268;
-    font-size: 20px;
-    margin: 10px;
-    font-weight: normal;
-}
-
-.product button {
-    background: #a05268;
-    color: white;
-    border: none;
-    padding: 10px;
-    width: 85%;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-.product button:hover {
-    background: #783b50;
-}
-
-/* FOOTER */
-
-footer {
-    background: #a05268;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    margin-top: 40px;
-    font-weight: bold;
-}
-
-/* RESPONSIVE */
-
-@media(max-width: 768px) {
-    .intro {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .banner {
-        width: 100%;
-    }
-
-    .products {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-    }
-
-    .filters {
-        flex-wrap: wrap;
-    }
-}
-
-@media(max-width: 450px) {
-    .products {
-        grid-template-columns: 1fr;
-    }
-}
-
-</style>
 
 
 <script>
