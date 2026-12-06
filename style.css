@@ -931,3 +931,514 @@ textarea:focus {
     }
 }
 }
+
+
+/* SHOP SECTION */
+
+.shop-section {
+    background: #f5f3f0;
+    padding: 60px 30px 20px;
+    color: #51434a;
+}
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.intro h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.intro p {
+    font-size: 18px;
+}
+
+.banner {
+    width: 45%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.search-box {
+    margin-top: 30px;
+    background: white;
+    border-radius: 30px;
+    width: 380px;
+    max-width: 100%;
+    padding: 12px 20px;
+    box-shadow: 0 5px 12px #ccc;
+    display: flex;
+    justify-content: space-between;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    font-size: 18px;
+    width: 90%;
+}
+
+.search-box span {
+    font-size: 28px;
+    color: #a05268;
+}
+
+/* FILTERS */
+
+.filters {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 35px 10px;
+    font-size: 17px;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+.product {
+    background: white;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 5px 15px #ddd;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-7px);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product h3 {
+    color: #a05268;
+    font-size: 20px;
+    margin: 10px;
+    font-weight: normal;
+}
+
+.product button {
+    background: #a05268;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 85%;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: #783b50;
+}
+
+/* FOOTER */
+
+footer {
+    background: #a05268;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+    .intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .banner {
+        width: 100%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width: 450px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f5f2;
+    color: #423b3b;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    width: 100%;
+    padding: 4.7vw 3.6vw 0;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 0.98fr 1.38fr;
+    gap: 5.1vw;
+    align-items: center;
+    min-height: 39vw;
+}
+
+.intro {
+    align-self: start;
+    padding-top: 0.4vw;
+}
+
+.eyebrow {
+    font-size: clamp(13px, 1.7vw, 24px);
+    letter-spacing: 0.34em;
+    color: #77706e;
+    margin: 0 0 7px 15px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 3.1vw, 46px);
+    font-weight: normal;
+    margin: 0 0 3px;
+    color: #514747;
+}
+
+.intro-copy {
+    font-size: clamp(14px, 1.62vw, 23px);
+    line-height: 1.32;
+    margin: 0 0 3.1vw 5px;
+    color: #383333;
+}
+
+/* CONTACT INFORMATION */
+
+.details {
+    margin-left: 8px;
+    display: grid;
+    gap: 11px;
+}
+
+.detail {
+    display: grid;
+    grid-template-columns: 43px 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.detail-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    color: #d66d91;
+    background: #f4e5e9;
+    border-radius: 3px;
+}
+
+.detail-icon svg {
+    width: 29px;
+    height: 29px;
+    fill: currentColor;
+}
+
+.detail strong {
+    display: block;
+    font-size: clamp(15px, 1.8vw, 25px);
+    line-height: 1.05;
+    color: #333;
+}
+
+.detail span {
+    display: block;
+    color: #ad7d88;
+    font-size: clamp(12px, 1.45vw, 20px);
+    white-space: nowrap;
+}
+
+/* MAKEUP IMAGE */
+
+.product-photo {
+    width: 100%;
+    display: block;
+    aspect-ratio: 365 / 457;
+    object-fit: cover;
+    border-radius: 15%;
+}
+
+/* CONTACT FORM */
+
+.form-card {
+    background: #fcebed;
+    border-radius: 8%;
+    padding: 1.1vw 2vw 0.6vw;
+}
+
+label {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(15px, 1.6vw, 23px);
+    color: #302a2a;
+    margin: 0 0 5px;
+}
+
+.field {
+    margin-bottom: 1.35vw;
+}
+
+input,
+textarea {
+    width: 100%;
+    border: 1px solid #bba9a9;
+    border-radius: 12px;
+    background: rgba(255,255,255,.12);
+    padding: 9px 12px;
+    font: 16px Arial;
+    color: #393333;
+    outline: none;
+}
+
+input {
+    height: 3vw;
+    min-height: 34px;
+}
+
+textarea {
+    height: 5vw;
+    min-height: 68px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #9d5968;
+}
+
+.send {
+    display: block;
+    width: 56%;
+    margin: 1.1vw auto 0;
+    border: 0;
+    border-radius: 30px;
+    padding: 11px 12px;
+    background: #9d5968;
+    color: #fff5f4;
+    font-family: Georgia, serif;
+    font-size: clamp(16px, 1.7vw, 24px);
+    cursor: pointer;
+}
+
+.send:hover {
+    background: #874957;
+}
+
+/* FOOTER */
+
+.footer {
+    margin: 6.7vw -3.6vw 0;
+    position: relative;
+    width: 100vw;
+    min-height: 150px;
+    padding-bottom: 20px;
+}
+
+/* Makeup tools image – far left.*/
+
+.tools-photo {
+    position: absolute;
+    left: 3.7vw;
+    bottom: 5px;
+
+    width: min(20.2vw, 285px);
+    height: auto;
+
+    display: block;
+}
+
+/* FOLLOW OUR JOURNEY - Exactly in the center of the page.*/
+
+.follow-title {
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 60vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #5a4e4e;
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 43px);
+
+    white-space: nowrap;
+
+    gap: 12px;
+}
+
+.follow-title::before,
+.follow-title::after {
+    content: "";
+    height: 2px;
+    background: #9e9290;
+    flex: 1;
+}
+
+/*Icons – below the title and centered on the page.*/
+
+.social-row {
+    position: absolute;
+
+    top: 60px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 50vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(55px, 8vw, 115px);
+
+    padding: 12px 0 22px;
+}
+
+.social-row a {
+    color: #050505;
+    display: inline-flex;
+}
+
+.social-row svg {
+    width: clamp(30px, 3.4vw, 48px);
+    height: clamp(30px, 3.4vw, 48px);
+}
+
+/* MAKEUP TOOLS IMAGE */
+
+tools-photo {
+
+    position: absolute;
+
+    left: 3.7vw;
+
+    bottom: 5px;
+
+    width: min(20.2vw, 285px);
+
+    height: auto;
+
+    display: block;
+
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 760px) {
+
+    .page {
+        padding: 28px 20px 0;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro {
+        padding-top: 0;
+    }
+
+    .intro-copy {
+        margin-bottom: 25px;
+    }
+
+    .details {
+        margin-bottom: 5px;
+    }
+
+    .product-photo {
+        width: min(100%, 380px);
+        margin: auto;
+        aspect-ratio: 1 / 1.1;
+    }
+
+    .form-card {
+        padding: 20px;
+        border-radius: 28px;
+    }
+
+    .field {
+        margin-bottom: 15px;
+    }
+
+    input {
+        height: 42px;
+    }
+
+    textarea {
+        height: 100px;
+    }
+
+    .send {
+        margin-top: 15px;
+        padding: 12px;
+    }
+
+    .footer {
+        margin: 45px -20px 0;
+    }
+
+    .follow-title {
+        font-size: 23px;
+        gap: 7px;
+    }
+
+    .social-row {
+        gap: 45px;
+        padding: 16px 0 22px;
+    }
+
+    .tools-photo {
+        width: 190px;
+        margin: 0 0 0 20px;
+    }
+
+    .detail span {
+        white-space: normal;
+    }
+}
+
