@@ -1,120 +1,111 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blush Beauty</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- HEADER -->
     <header class="header">
 
-        
-<div class="search">
-    <img src="Baggg.jpg.png" class="bag" alt="">
+        <div class="header-left">
 
-    <input type="search" placeholder="search">
+            <a href="shop.html" class="bag" aria-label="Shopping bag">
+                <svg viewBox="0 0 40 48">
+                    <path d="M7 16 H33 L36 44 H4 Z"/>
+                    <path d="M13 17 V12 A7 7 0 0 1 27 12 V17"/>
+                </svg>
+            </a>
 
-    <span class="search-icon">⌕</span>
-</div>
-
-
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About us</a>
-            <a href="shopping.html">Shopping Page</a>
-            <a href="Contact.html">Contact us</a>
-        </nav>
-
-        <!-- LOGO -->
-
-        <div class="brand">
-
-            <div class="brand-name">
-                BLUSH<br>
-                BEAUTY
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <span class="search-icon"></span>
             </div>
 
-            <img src="logo.png" alt="Blush Beauty Logo">
-
         </div>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About us</a>
+            <a href="shop.html">Shopping page</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+
+        <div class="brand">
+            <div class="brand-name">
+                BLUSH<br>BEAUTY
+            </div>
+
+            <div class="about-brand">
+        <div>BLUSH<br>BEAUTY</div>
+        <img src="images/logo.png" alt="Blush Beauty Logo">
+    </div>
 
     </header>
+<main class="about-content">
 
-    <!-- Main Section -->
-    <main class="main-section">
+    <section class="about-mission">
+        <h1>MORE THAN JUST BEAUTY</h1>
 
-        <section class="left-section">
-            <h1>MORE THAN JUST BEAUTY</h1>
+        <p>
+            At Blush Beauty, we believe beauty is a form of
+            self-love. We offer high-quality makeup that celebrates
+            your natural beauty.
+        </p>
 
-            <p>
-                At Blush Beauty, we believe beauty is a form of
-                self-love. We offer high-quality makeup that
-                celebrates your natural beauty.
-            </p>
+        <hr>
 
-            <hr>
+        <p>
+            Our mission is to inspire confidence and celebrate
+            natural beauty through high-quality products. We value
+            authenticity, self-love, and inclusivity, creating a
+            trusted brand where everyone feels beautiful and
+            confident.
+        </p>
+    </section>
 
-            <p class="mission">
-                Our mission is to inspire confidence and celebrate
-                natural beauty through high-quality products.
-                We value authenticity, self-love, and inclusivity,
-                creating a trusted brand where everyone feels
-                beautiful and confident.
-            </p>
-        </section>
+    <div class="about-image">
+        <img src="images/Lipstick.jpg.png" alt="Blush Beauty Makeup">
+    </div>
 
-        <div class="product-image">
-            <img src="Lipstick.jpg.png" alt="Blush Beauty Makeup">
-        </div>
+    <section class="about-history">
+        <h1>OUR HISTORY</h1>
 
-        <section class="right-section">
-            <h1>OUR HISTORY</h1>
+        <p>
+            Blush Beauty started with a passion for makeup and a
+            vision to make beauty accessible to everyone. Over the
+            years, we have built relationships with beauty
+            suppliers, cosmetics manufacturers, and makeup artists
+            to offer high-quality products inspired by the latest trends.
+        </p>
 
-            <p>
-                Blush Beauty started with a passion for makeup
-                and a vision to make beauty accessible to everyone.
-                Over the years, we have built relationships with
-                beauty suppliers, cosmetics manufacturers, and
-                makeup artists to offer high-quality products
-                inspired by the latest trends.
-            </p>
+        <p>
+            Today, we continue to grow by focusing on quality,
+            customer satisfaction, and self-confidence. Our goal
+            is to help everyone express their unique beauty and
+            feel confident every day.
+        </p>
+    </section>
 
-            <p>
-                Today, we continue to grow by focusing on quality,
-                customer satisfaction, and self-confidence.
-                Our goal is to help everyone express their unique
-                beauty and feel confident every day.
-            </p>
-        </section>
+</main>
 
-    </main>
+<footer class="about-footer">
+    <img src="images/Hearttt.jpg.png" alt="Pink Heart">
 
-    <!-- Footer -->
-    <footer class="footer">
+    <div>
+        <h3>BE PART OF OUR JOURNEY</h3>
+        <p>Lets stay connected</p>
+    </div>
 
-        <div class="heart">
-    <img src="Hearttt.jpg.png" alt="Beauty">
-</div>
-
-        <div class="footer-text">
-            <h2>BE PART OF OUR JOURNEY</h2>
-            <p>Let's stay connected</p>
-        </div>
-
-  <div class="lipstick">
-    <img src="colors.jpg99.png" alt="Lipstick">
-</div>
-
-    </footer>
-
-    <script src="script.js"></script>
+    <img src="images/colors.jpg99.png" alt="Makeup Brushes">
+</footer>
 
 </body>
 </html>

@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blush Beauty</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="header-left">
+
+            <a href="shop.html" class="bag" aria-label="Shopping bag">
+                <svg viewBox="0 0 40 48">
+                    <path d="M7 16 H33 L36 44 H4 Z"/>
+                    <path d="M13 17 V12 A7 7 0 0 1 27 12 V17"/>
+                </svg>
+            </a>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <span class="search-icon"></span>
+            </div>
+
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About us</a>
+            <a href="shop.html">Shopping page</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+
+        <div class="brand">
+            <div class="brand-name">
+                BLUSH<br>BEAUTY
+            </div>
+
+            <div class="about-brand">
+        <div>BLUSH<br>BEAUTY</div>
+        <img src="images/logo.png" alt="Blush Beauty Logo">
+    </div>
+
+    </header>
+
+    <!-- SHOP INTRO -->
+    <main>
+
+        <section class="shop-intro">
+
+            <div class="shop-intro-text">
+
+                <h1>SHOP OUR PRODUCTS</h1>
+
+                <p>Discover your beauty essentials</p>
+
+                <div class="product-search">
+                    <input type="text" id="productSearch"
+                           placeholder="Search...">
+                    <span>⌕</span>
+                </div>
+
+                <div class="shop-filters">
+
+                    <div>
+                        <label for="priceFilter">&lt; Price Range</label>
+                        <select id="priceFilter">
+                            <option value="all">All Prices</option>
+                            <option value="low">Under $20</option>
+                            <option value="high">$20 and above</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="categoryFilter">&lt; Category</label>
+                        <select id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="face">Face</option>
+                            <option value="eyes">Eyes</option>
+                            <option value="cheeks">Cheeks</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="sortFilter">SORT BY</label>
+                        <select id="sortFilter">
+                            <option value="popular">Most Popular</option>
+                            <option value="low">Price: Low to High</option>
+                            <option value="high">Price: High to Low</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="shop-banner">
+                <img src="images/Makeup Brush.jpg.png"
+                     alt="Makeup Beauty Tools">
+            </div>
+
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="products">
+
+            <div class="product-card" data-category="face" data-price="18">
+                <img src="images/Foundation.jpg.png" alt="Foundation">
+                <h3>Foundation</h3>
+                <p>$18</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="eyes" data-price="12">
+                <img src="images/Mascara.jpg.png" alt="Mascara">
+                <h3>Mascara</h3>
+                <p>$12</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="cheeks" data-price="15">
+                <img src="images/Blush.jpg.png" alt="Blush">
+                <h3>Blush</h3>
+                <p>$15</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="cheeks" data-price="20">
+                <img src="images/Cream blush pallet.png" alt="Cream Blush Palette">
+                <h3>Cream blush<br>palette</h3>
+                <p>$20</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="shop-footer">
+        <h3>Beauty Support We are here for you</h3>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
